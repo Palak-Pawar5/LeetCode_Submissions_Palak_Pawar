@@ -1,7 +1,7 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        int digit,original=x;
-        int rev=0;
+        long digit,original=x;
+        long rev=0;
         while(x > 0){
             digit = x % 10;
             rev = rev * 10 + digit;
