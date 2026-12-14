@@ -8,14 +8,14 @@ class Solution {
         }
         while(x!=0){
             digit = x % 10;
-            if (rev > Integer.MAX_VALUE / 10 ||
-                (rev == Integer.MAX_VALUE / 10 && digit > 7)) {
-                return false;
-            }
-            if (rev < Integer.MIN_VALUE / 10 ||
-                (rev == Integer.MIN_VALUE / 10 && digit < -8)) {
-                return false;
-            }
+            // if (rev > Integer.MAX_VALUE / 10 ||
+            //     (rev == Integer.MAX_VALUE / 10 && digit > 7)) {
+            //     return false;
+            // }
+            // if (rev < Integer.MIN_VALUE / 10 ||
+            //     (rev == Integer.MIN_VALUE / 10 && digit < -8)) {
+            //     return false;
+            // }
             rev = rev * 10 + digit;
             x = x / 10;
         }
