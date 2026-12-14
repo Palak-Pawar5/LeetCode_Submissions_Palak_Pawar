@@ -3,9 +3,9 @@ class Solution {
         int digit;
         int rev=0;
         int original=x;
-        if ( x == 0){
-            return true;
-        }
+        // if ( x == 0){
+        //     return true;
+        // }
         while(x > 0){
             digit = x % 10;
             rev = rev * 10 + digit;
@@ -16,6 +16,5 @@ class Solution {
         }else{
             return false;
         }
-        //return true;
     }
 }
