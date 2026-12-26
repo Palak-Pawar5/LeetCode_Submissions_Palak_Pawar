@@ -5,14 +5,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Palak-Pawar5/LeetCode_Submissions_Palak_Pawar/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/Palak-Pawar5/LeetCode_Submissions_Palak_Pawar/tree/master/0189-rotate-array) |
 | [0507-perfect-number](https://github.com/Palak-Pawar5/LeetCode_Submissions_Palak_Pawar/tree/master/0507-perfect-number) |
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Palak-Pawar5/LeetCode_Submissions_Palak_Pawar/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Palak-Pawar5/LeetCode_Submissions_Palak_Pawar/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Palak-Pawar5/LeetCode_Submissions_Palak_Pawar/tree/master/0485-max-consecutive-ones) |
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Palak-Pawar5/LeetCode_Submissions_Palak_Pawar/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Palak-Pawar5/LeetCode_Submissions_Palak_Pawar/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
